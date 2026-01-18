@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-AUFR950810HMNGRB01
+AUFR950810HMNGRB01
